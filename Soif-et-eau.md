@@ -1,7 +1,5 @@
 # Soif et eau
 
-![Barre de soif (gouttes)](images/hud-soif.png)
-
 ## La jauge
 - Dix **gouttes** à droite, au-dessus de ta barre de faim (20 points au total).
 - La soif baisse avec le temps, plus vite quand tu **sprintes** (×2,5) et quand il fait **chaud** (désert, badlands, Nether, ou corps trop chaud : ×2).
@@ -38,8 +36,6 @@ Tu bois une bouteille avec un **clic droit** ; tu récupères une bouteille vide
 > Ces boissons sont des objets du mod ; tu peux les récupérer en créatif.
 
 ## Gourdes et pastilles
-![Une gourde et des pastilles](images/gourdes.png)
-
 | Objet | Capacité | Soif rendue par gorgée |
 |---|---|---|
 | Gourde en cuir | 3 gorgées | 5 |

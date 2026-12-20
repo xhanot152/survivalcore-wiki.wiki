@@ -1,7 +1,5 @@
 # Vêtements
 
-![Le joueur avec ses vêtements](images/vetements-portes.png)
-
 Les vêtements se **portent comme une armure** : clic droit pour les équiper, et tu les vois sur ton personnage. Ils ne protègent pas des coups : ils protègent du **froid** ou de la **chaleur** (voir [Température](Temperature)).
 
 | Vêtement | Emplacement | Contre | Protection | Aspect |

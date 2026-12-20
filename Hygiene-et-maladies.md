@@ -1,7 +1,5 @@
 # Hygiène et maladies
 
-![Bulles de propreté et crâne de maladie](images/hud-hygiene.png)
-
 ## La propreté
 Dix **bulles** à gauche, au-dessus du thermomètre. Tu te salis avec le temps (plus vite en sprintant ou quand il fait chaud).
 
@@ -30,8 +28,6 @@ Tu ne peux avoir qu'**une maladie à la fois**. Un **crâne coloré** apparaît 
 La **trousse de soins** guérit toutes les maladies.
 
 ## Les soins
-![Les médicaments](images/soins.png)
-
 | Soin | Soigne | Vie rendue |
 |---|---|---|
 | Bandage | — | 4 |

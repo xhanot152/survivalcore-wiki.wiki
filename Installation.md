@@ -18,8 +18,6 @@
 4. Pour Fabric, copie aussi **Fabric API** dans ce même dossier.
 5. Lance Minecraft avec le bon profil. Dans le menu **Mods**, tu dois voir « Survival Core » avec son icône.
 
-![Survival Core dans la liste des mods](images/liste-des-mods.png)
-
 > **Important :** n'installe qu'**un seul** fichier Survival Core à la fois, celui de ton chargeur et de ta version de Minecraft.
 
 ## Premier lancement

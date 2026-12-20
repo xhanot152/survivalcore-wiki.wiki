@@ -3,11 +3,9 @@
 ## Dans le jeu : le bouton « Survival Core »
 Appuie sur **Échap** : un bouton **Survival Core** apparaît **en haut à gauche** du menu pause.
 
-![Le bouton dans le menu Échap](images/menu-echap-bouton.png)
+![Le bouton Survival Core dans le menu Échap](images/menu-echap-bouton.png)
 
 Il ouvre l'écran de réglages :
-
-![L'écran de réglages](images/ecran-reglages.png)
 
 - **Langue du mod** : *Auto* (langue du jeu / du système), *Français* ou *English*. Elle change les messages **et** les noms des objets.
 - **Six interrupteurs** : Soif, Température, Fatigue, Hygiène, Maladies, Nutrition. Un système coupé disparaît du jeu **et** de l'écran (sa barre est cachée).

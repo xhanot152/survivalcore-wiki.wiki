@@ -1,7 +1,5 @@
 # Guide du débutant
 
-![Un joueur au bord d'un lac](images/guide-lac.png)
-
 Les barres du HUD te disent comment tu vas (voir [Configuration](Configuration) pour les couper). Voici l'ordre conseillé.
 
 ## 1. L'eau d'abord

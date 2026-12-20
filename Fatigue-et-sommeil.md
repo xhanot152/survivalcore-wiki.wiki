@@ -1,7 +1,5 @@
 # Fatigue et sommeil
 
-![Barre d'énergie (éclairs)](images/hud-fatigue.png)
-
 ## La jauge
 Dix **éclairs** à droite : ils représentent ton **énergie**. Ils se vident avec le temps (une trentaine de minutes de jeu pour tout perdre) et plus vite quand tu **sprintes**.
 

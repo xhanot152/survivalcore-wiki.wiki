@@ -1,7 +1,5 @@
 # Température
 
-![Jauge de température et thermomètre](images/hud-temperature.png)
-
 ## La jauge
 À gauche, au-dessus de ta barre de vie : un **thermomètre**, ta température du corps en °C, et une jauge **bleu / vert / rouge**. Le centre vert est le confort (37 °C).
 

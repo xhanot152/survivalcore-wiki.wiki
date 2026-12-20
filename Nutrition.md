@@ -1,7 +1,5 @@
 # Nutrition
 
-![Les quatre jauges de nutrition](images/hud-nutrition.png)
-
 ## Les quatre jauges
 À droite, au-dessus de la barre de fatigue : quatre petites icônes, avec leur valeur en chiffres.
 

@@ -6,7 +6,7 @@
 
 Versions : **Minecraft 26.2 et 26.3** — **Fabric, NeoForge et Forge**. Interface en **français** et en **anglais**.
 
-![Aperçu du HUD](images/apercu-hud.png)
+![Le HUD de Survival Core en survie](images/apercu-hud.png)
 
 ## Par où commencer ?
 - [Installation](Installation) : installer le mod

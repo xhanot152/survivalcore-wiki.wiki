@@ -2,13 +2,9 @@
 
 Survival Core ajoute **74 objets**. Ils sont tous dans l'onglet créatif **Survival Core**, et se fabriquent en survie (voir [Recettes](Recettes)).
 
-![Onglet créatif Survival Core](images/onglet-creatif.png)
-
 ## Eaux et boissons
 
 Se boivent avec un clic droit. Voir [Soif et eau](Soif-et-eau).
-
-![Objets - Eaux et boissons](images/objets-eaux-et-boissons.png)
 
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
@@ -34,8 +30,6 @@ Se boivent avec un clic droit. Voir [Soif et eau](Soif-et-eau).
 
 Voir [Soif et eau](Soif-et-eau).
 
-![Objets - Gourdes et purification](images/objets-gourdes-et-purification.png)
-
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
 | Gourde en cuir | `/give @s survivalcore:leather_flask` |
@@ -46,8 +40,6 @@ Voir [Soif et eau](Soif-et-eau).
 ## Nourriture
 
 Voir [Nutrition](Nutrition) et [Cuisine](Cuisine).
-
-![Objets - Nourriture](images/objets-nourriture.png)
 
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
@@ -75,8 +67,6 @@ Voir [Nutrition](Nutrition) et [Cuisine](Cuisine).
 
 Les **couteaux** sont nécessaires au plan de travail. Les autres ustensiles se fabriquent mais n'ont pas encore d'usage dans une recette.
 
-![Objets - Ustensiles](images/objets-ustensiles.png)
-
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
 | Couteau de cuisine | `/give @s survivalcore:kitchen_knife` |
@@ -90,8 +80,6 @@ Les **couteaux** sont nécessaires au plan de travail. Les autres ustensiles se 
 ## Soins et thermomètres
 
 Voir [Hygiène et maladies](Hygiene-et-maladies) et [Température](Temperature).
-
-![Objets - Soins et thermomètres](images/objets-soins-et-thermometres.png)
 
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
@@ -110,8 +98,6 @@ Voir [Hygiène et maladies](Hygiene-et-maladies) et [Température](Temperature).
 
 Voir [Hygiène et maladies](Hygiene-et-maladies).
 
-![Objets - Hygiène](images/objets-hygiene.png)
-
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
 | Savon | `/give @s survivalcore:soap` |
@@ -122,8 +108,6 @@ Voir [Hygiène et maladies](Hygiene-et-maladies).
 ## Vêtements
 
 Voir [Vêtements](Vetements).
-
-![Objets - Vêtements](images/objets-vetements.png)
 
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
@@ -139,8 +123,6 @@ Voir [Vêtements](Vetements).
 ## Couchage et confort
 
 Voir [Fatigue et sommeil](Fatigue-et-sommeil).
-
-![Objets - Couchage et confort](images/objets-couchage-et-confort.png)
 
 | Objet | Commande pour l'obtenir en créatif |
 |---|---|
