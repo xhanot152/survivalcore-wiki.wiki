@@ -1,7 +1,7 @@
 # FAQ
 
 **Je ne vois aucune barre à l'écran.**
-Tu es peut-être en créatif ou en spectateur : les barres sont cachées dans ces modes. Passe en survie. Vérifie aussi que le système n'est pas coupé dans le menu **Échap → Survival Core**.
+Tu es peut-être en créatif ou en spectateur : les barres sont cachées dans ces modes. Passe en survie. Vérifie aussi que le système n'est pas coupé dans le menu **Échap → Quenchfire**.
 
 **Les barres se chevauchent avec celles de Minecraft.**
 Quand tu es sous l'eau, les barres de droite montent d'une rangée pour laisser les bulles d'air. Sur monture, certains éléments de Minecraft peuvent se superposer.
@@ -22,7 +22,7 @@ Il faut du **combustible** : clic droit avec du charbon ou du bois. Il s'allume 
 Il faut une source de chaleur **allumée** juste **sous** la bouilloire (un feu de camp éteint ne compte pas).
 
 **Comment changer la langue ?**
-**Échap → Survival Core → Langue du mod**. Voir [Configuration](Configuration).
+**Échap → Quenchfire → Langue du mod**. Voir [Configuration](Configuration).
 
 **Je meurs, que deviennent mes jauges ?**
 Elles sont **remises à zéro** à la mort (soif pleine, plus de fatigue, plus de maladie…).

@@ -14,11 +14,11 @@
 ## Étapes
 1. Installe le chargeur de mods de ton choix et lance Minecraft une fois avec lui.
 2. Ouvre le dossier du jeu : `Win + R`, tape `%appdata%\.minecraft`, puis ouvre le dossier **mods** (crée-le s'il n'existe pas).
-3. Copie dedans le fichier `.jar` de **Survival Core** qui correspond à ta version et à ton chargeur.
+3. Copie dedans le fichier `.jar` de **Quenchfire** qui correspond à ta version et à ton chargeur.
 4. Pour Fabric, copie aussi **Fabric API** dans ce même dossier.
-5. Lance Minecraft avec le bon profil. Dans le menu **Mods**, tu dois voir « Survival Core » avec son icône.
+5. Lance Minecraft avec le bon profil. Dans le menu **Mods**, tu dois voir « Quenchfire » avec son icône.
 
-> **Important :** n'installe qu'**un seul** fichier Survival Core à la fois, celui de ton chargeur et de ta version de Minecraft.
+> **Important :** n'installe qu'**un seul** fichier Quenchfire à la fois, celui de ton chargeur et de ta version de Minecraft.
 
 ## Premier lancement
-Le mod crée un fichier de réglages : `config\survivalcore.properties`. Tu peux aussi tout régler en jeu, avec le bouton **Survival Core** du menu Échap (voir [Configuration](Configuration)).
+Le mod crée un fichier de réglages : `config\quenchfire.properties`. Tu peux aussi tout régler en jeu, avec le bouton **Quenchfire** du menu Échap (voir [Configuration](Configuration)).

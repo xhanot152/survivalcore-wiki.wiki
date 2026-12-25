@@ -1,9 +1,9 @@
 # Configuration
 
-## Dans le jeu : le bouton « Survival Core »
-Appuie sur **Échap** : un bouton **Survival Core** apparaît **en haut à gauche** du menu pause.
+## Dans le jeu : le bouton « Quenchfire »
+Appuie sur **Échap** : un bouton **Quenchfire** apparaît **en haut à gauche** du menu pause.
 
-![Le bouton Survival Core dans le menu Échap](images/menu-echap-bouton.png)
+![Le bouton Quenchfire dans le menu Échap](images/menu-echap-bouton.png)
 
 Il ouvre l'écran de réglages :
 
@@ -14,7 +14,7 @@ Il ouvre l'écran de réglages :
 > En **multijoueur**, ce sont les réglages du **serveur** qui comptent.
 
 ## Dans le fichier
-Le fichier `config\survivalcore.properties` contient les mêmes réglages, plus quelques autres :
+Le fichier `config\quenchfire.properties` contient les mêmes réglages, plus quelques autres :
 
 | Clé | Rôle | Valeur par défaut |
 |---|---|---|

@@ -1,4 +1,4 @@
-**Survival Core**
+**Quenchfire**
 
 - [Accueil](Home)
 - [Installation](Installation)

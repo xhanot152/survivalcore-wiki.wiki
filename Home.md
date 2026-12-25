@@ -1,12 +1,12 @@
-# Survival Core
+# Quenchfire
 
-![Logo Survival Core](images/logo.png)
+![Logo Quenchfire](images/logo.png)
 
-**Survival Core** est un mod de survie pour Minecraft : ton personnage a soif, froid ou chaud, se fatigue, se salit, tombe malade et doit manger équilibré. Pour s'en sortir, il faut purifier l'eau, cuisiner, bien s'habiller et se reposer.
+**Quenchfire** est un mod de survie pour Minecraft : ton personnage a soif, froid ou chaud, se fatigue, se salit, tombe malade et doit manger équilibré. Pour s'en sortir, il faut purifier l'eau, cuisiner, bien s'habiller et se reposer.
 
 Versions : **Minecraft 26.2 et 26.3** — **Fabric, NeoForge et Forge**. Interface en **français** et en **anglais**.
 
-![Le HUD de Survival Core en survie](images/apercu-hud.png)
+![Le HUD de Quenchfire en survie](images/apercu-hud.png)
 
 ## Par où commencer ?
 - [Installation](Installation) : installer le mod
